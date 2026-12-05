@@ -1,5 +1,10 @@
-// Shared footer for subpages
-document.body.insertAdjacentHTML('beforeend', `
+// Shared footer for subpages — bilingual: EN (root) and 繁體中文 (/zh/)
+(function () {
+  var zh = location.pathname.indexOf('/zh/') !== -1;
+  var p = zh ? '../' : '';
+
+  if (!zh) {
+    document.body.insertAdjacentHTML('beforeend', `
 <footer class="ft">
   <div class="cols">
     <div><h4>Products</h4><ul>
@@ -38,3 +43,46 @@ document.body.insertAdjacentHTML('beforeend', `
   </div>
   <div class="base"><span>Privacy Settings</span><a href="eula.html#section6" style="color:inherit">Privacy Notice</a><a href="eula.html" style="color:inherit">End User License Agreement</a><a href="eula.html#section17" style="color:inherit">EU consumers: Withdraw from Contract Here</a><span style="margin-left:auto">© 2006 — 2026 ZZZZZ (USA), Inc.</span><span>All services operational</span></div>
 </footer>`);
+    return;
+  }
+
+  document.body.insertAdjacentHTML('beforeend', `
+<footer class="ft">
+  <div class="cols">
+    <div><h4>產品</h4><ul>
+      <li><a href="` + p + `payments.html">Pay Station</a></li><li><a href="` + p + `anti-fraud.html">防詐騙</a></li>
+      <li><a href="` + p + `subscriptions.html">訂閱方案</a></li><li><a href="` + p + `web-shop.html">Site Builder</a></li>
+      <li><a href="` + p + `sdk.html">遊戲內服務</a></li><li><a href="` + p + `payments.html">登入</a></li></ul></div>
+    <div><h4>資源</h4><ul>
+      <li><a href="` + p + `blog.html">部落格</a></li><li><a href="` + p + `newsroom.html">新聞中心</a></li><li><a href="` + p + `events.html">活動</a></li>
+      <li><a href="` + p + `partner-spotlight.html">合作夥伴專題</a></li><li><a href="` + p + `the-zz-report.html">The ZZZZZ Report</a></li>
+      <li><a href="` + p + `world-map.html">ZZZZZ 全球分佈圖</a></li><li><a href="` + p + `podcast.html">Podcast</a></li><li><a href="` + p + `tax-management.html">稅務管理</a></li>
+      <li><a href="` + p + `ai-toolkit.html">技術文件</a></li><li><a href="` + p + `sitemap.html">網站地圖</a></li></ul></div>
+    <div><h4>關於 ZZZZZ</h4><ul>
+      <li><a href="` + p + `about-us.html">關於我們</a></li><li><a href="` + p + `our-culture-and-values.html">企業文化</a></li><li><a href="` + p + `security.html">安全防護</a></li>
+      <li><a href="` + p + `sponsorships.html">贊助</a></li><li><a href="` + p + `ecosystem-marketplace.html">生態系市集</a></li>
+      <li><a href="` + p + `careers.html">工作機會</a></li><li><a href="` + p + `contact-us.html">聯絡我們</a></li><li><a href="` + p + `numbers.html">ZZZZZ 數據一覽</a></li></ul></div>
+    <div><h4>解決方案</h4><ul>
+      <li><a href="` + p + `web-shop.html">Web Shop</a></li><li><a href="` + p + `mobile-buy-button.html">Mobile Buy Button</a></li>
+      <li><a href="` + p + `publishing-suite.html">Publishing Suite</a></li><li><a href="` + p + `payments.html">付款</a></li>
+      <li><a href="` + p + `zz-pay.html">ZZZZZ Pay</a></li><li><a href="` + p + `for-blockchain-layer.html">區塊鏈</a></li><li><a href="` + p + `gold-gift-card.html">ZZZZZ Gold</a></li>
+      <li><a href="` + p + `funding.html">融資</a></li>
+      <li><a href="` + p + `partner-network.html">合作夥伴網路</a></li>
+      <li><a href="` + p + `discord-bot.html">Discord 機器人</a></li><li><a href="` + p + `mall.html">ZZZZZ Mall</a></li><li><a href="` + p + `sitemap.html">所有解決方案</a></li></ul></div>
+    <div class="comm"><h4>快速連結</h4><ul>
+      <li><a href="` + p + `index.html#bottom">預約會議</a></li>
+      <li><a href="` + p + `careers.html">工作機會</a></li>
+      <li><a href="` + p + `events.html">活動</a></li>
+      <li><a href="` + p + `sitemap.html">常見問題</a></li><li><a href="` + p + `contact-us.html">支援服務</a></li></ul>
+      <h4 style="margin-top:34px">加入 ZZZZZ 社群</h4>
+      <p style="font-size:13px;line-height:1.5">別錯過任何消息!第一時間掌握我們最新的開發者工具與產品發佈動態,隨時了解產業新聞與活動。</p>
+      <form onsubmit="return false" style="display:flex;gap:10px;margin-top:14px">
+        <input class="f-in" style="margin:0" placeholder="電子郵件地址">
+        <button class="btn btn-cy btn-sm">訂閱</button>
+      </form>
+      <p class="consent">提交此表單即表示您同意接收 ZZZZZ 的最新消息與優惠資訊,您可隨時取消訂閱。詳情請閱讀我們的<a href="` + p + `eula.html#section6" style="color:inherit">《隱私權聲明》</a>。</p>
+    </div>
+  </div>
+  <div class="base"><span>隱私權設定</span><a href="` + p + `eula.html#section6" style="color:inherit">隱私權聲明</a><a href="` + p + `eula.html" style="color:inherit">最終使用者授權協議</a><a href="` + p + `eula.html#section17" style="color:inherit">歐盟消費者：於此申請解除合約</a><span style="margin-left:auto">© 2006 — 2026 ZZZZZ (USA), Inc.</span><span>所有服務正常運作</span></div>
+</footer>`);
+})();

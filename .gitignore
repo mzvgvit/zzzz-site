@@ -1,0 +1,12 @@
+# local artifacts not part of the site
+.DS_Store
+~$*
+.playwright-mcp/
+*.docx
+*.xlsx
+*.md
+homepage-render.png
+img/hero-1.png
+img/hero-2.png
+img/hero-3.png
+img/hero-4.png
