@@ -41,7 +41,7 @@
       <p class="consent">By submitting this form, you agree to receive updates and offers from Miracle Inc. limited. You may unsubscribe at any time. For more information, please read our <a href="eula.html#section6" style="color:inherit">Privacy Notice</a>.</p>
     </div>
   </div>
-  <div class="base"><span>Privacy Settings</span><a href="eula.html#section6" style="color:inherit">Privacy Notice</a><a href="eula.html" style="color:inherit">End User License Agreement</a><a href="eula.html#section17" style="color:inherit">EU consumers: Withdraw from Contract Here</a><span style="margin-left:auto">© 2006 — 2026 Miracle Inc. limited</span><span>All services operational</span></div>
+  <div class="base"><span>Privacy Settings</span><a href="eula.html#section6" style="color:inherit">Privacy Notice</a><a href="eula.html" style="color:inherit">End User License Agreement</a><a href="eula.html#section17" style="color:inherit">EU consumers: Withdraw from Contract Here</a><span style="margin-left:auto">© Miracle Inc. limited</span><span>All services operational</span></div>
 </footer>`);
     return;
   }
@@ -83,6 +83,6 @@
       <p class="consent">提交此表單即表示您同意接收 Miracle Inc. limited 的最新消息與優惠資訊,您可隨時取消訂閱。詳情請閱讀我們的<a href="` + p + `eula.html#section6" style="color:inherit">《隱私權聲明》</a>。</p>
     </div>
   </div>
-  <div class="base"><span>隱私權設定</span><a href="` + p + `eula.html#section6" style="color:inherit">隱私權聲明</a><a href="` + p + `eula.html" style="color:inherit">最終使用者授權協議</a><a href="` + p + `eula.html#section17" style="color:inherit">歐盟消費者：於此申請解除合約</a><span style="margin-left:auto">© 2006 — 2026 Miracle Inc. limited</span><span>所有服務正常運作</span></div>
+  <div class="base"><span>隱私權設定</span><a href="` + p + `eula.html#section6" style="color:inherit">隱私權聲明</a><a href="` + p + `eula.html" style="color:inherit">最終使用者授權協議</a><a href="` + p + `eula.html#section17" style="color:inherit">歐盟消費者：於此申請解除合約</a><span style="margin-left:auto">© Miracle Inc. limited</span><span>所有服務正常運作</span></div>
 </footer>`);
 })();
