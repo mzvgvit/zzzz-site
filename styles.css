@@ -403,3 +403,10 @@ footer { background: var(--dark-2); color: #d7dddd; margin-top: 72px; }
 .topbar .logo { font-size: 21px; letter-spacing: .08em; gap: 8px; }
 .top .logo { font-size: 19px; }
 .topbar .logo svg, .top .logo svg { width: 28px; height: 28px; }
+
+/* product chips as links (accordion tails) */
+a.chip { display: inline-block; text-decoration: none; color: #14201f; }
+a.chip.active { color: #14201f; }
+a.chip:hover { border-color: var(--accent-strong); color: #14201f; }
+a.acc-more { text-decoration: none; }
+a.acc-more .arr { margin-left: 4px; color: #0aa6c9; }
