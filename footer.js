@@ -35,7 +35,7 @@
       <h4 style="margin-top:34px">Join the ZZZZZ community</h4>
       <p style="font-size:13px;line-height:1.5">Don't miss a beat! Be the first to learn about our new developer tools and latest solution releases, and stay informed about industry news and events.</p>
       <form onsubmit="return false" style="display:flex;gap:10px;margin-top:14px">
-        <input class="f-in" style="margin:0" placeholder="Email address">
+        <input class="f-in" style="margin:0" placeholder="Email address" aria-label="Email address">
         <button class="btn btn-cy btn-sm">Sign up</button>
       </form>
       <p class="consent">By submitting this form, you agree to receive updates and offers from ZZZZZ. You may unsubscribe at any time. For more information, please read our <a href="eula.html#section6" style="color:inherit">Privacy Notice</a>.</p>
@@ -77,7 +77,7 @@
       <h4 style="margin-top:34px">加入 ZZZZZ 社群</h4>
       <p style="font-size:13px;line-height:1.5">別錯過任何消息!第一時間掌握我們最新的開發者工具與產品發佈動態,隨時了解產業新聞與活動。</p>
       <form onsubmit="return false" style="display:flex;gap:10px;margin-top:14px">
-        <input class="f-in" style="margin:0" placeholder="電子郵件地址">
+        <input class="f-in" style="margin:0" placeholder="電子郵件地址" aria-label="電子郵件地址">
         <button class="btn btn-cy btn-sm">訂閱</button>
       </form>
       <p class="consent">提交此表單即表示您同意接收 ZZZZZ 的最新消息與優惠資訊,您可隨時取消訂閱。詳情請閱讀我們的<a href="` + p + `eula.html#section6" style="color:inherit">《隱私權聲明》</a>。</p>
