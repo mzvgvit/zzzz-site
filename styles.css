@@ -393,3 +393,8 @@ footer { background: var(--dark-2); color: #d7dddd; margin-top: 72px; }
 .top .langsw .cur { background: #e8e8e4; color: #0d1417; }
 .top .langsw a:not(.cur):hover { color: #5fd9f8; }
 @media (max-width: 640px){ .langsw { font-size: 11px; } .langsw a, .langsw span { padding: 6px 9px; } }
+
+/* real game art in case cards (replaces mock placeholders) */
+.case .ph { position: relative; overflow: hidden; }
+.case .ph .ph-img, .ph-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+.mock-card .mock-img { width: 100%; flex: 1; object-fit: cover; border-radius: 3px; display: block; min-height: 0; }

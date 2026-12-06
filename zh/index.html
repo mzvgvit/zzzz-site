@@ -144,7 +144,7 @@
             <div class="prod-tag">直接銷售。賺得更多。掌控與玩家的關係。</div>
           </div>
           <div class="prod-tiles">
-            <div class="tile tile-a"><div class="mock" aria-hidden="true"><div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">shop.zzzzz.com</span></div><div class="mock-grid"><div class="mock-card"><div class="mock-art a1"></div><div class="mock-line"></div><div class="mock-price">$19.99</div></div><div class="mock-card"><div class="mock-art a2"></div><div class="mock-line"></div><div class="mock-price">$9.99</div></div><div class="mock-card"><div class="mock-art a3"></div><div class="mock-line"></div><div class="mock-price">$14.99</div></div></div></div><span class="tile-cap">商店頁面</span></div>
+            <div class="tile tile-a"><div class="mock" aria-hidden="true"><div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">shop.zzzzz.com</span></div><div class="mock-grid"><div class="mock-card"><img class="mock-img" src="../img/games/thumb-1.jpg" alt="" loading="lazy"><div class="mock-line"></div><div class="mock-price">$19.99</div></div><div class="mock-card"><img class="mock-img" src="../img/games/thumb-2.jpg" alt="" loading="lazy"><div class="mock-line"></div><div class="mock-price">$9.99</div></div><div class="mock-card"><img class="mock-img" src="../img/games/thumb-3.jpg" alt="" loading="lazy"><div class="mock-line"></div><div class="mock-price">$14.99</div></div></div></div><span class="tile-cap">商店頁面</span></div>
             <div class="tile tile-b"><div class="mock" aria-hidden="true"><div class="mock-dash"><div class="mock-sb"><i class="on"></i><i></i><i></i><i></i></div><div class="mock-main"><div class="mock-stats"><div class="mock-stat"><em>1.8M</em><s>7 天玩家數</s></div><div class="mock-stat"><em>+14%</em><s>營收</s></div></div><svg class="mock-svg" viewBox="0 0 100 30" preserveAspectRatio="none"><polyline points="0,24 14,19 28,21 42,12 56,15 70,8 84,11 100,4" fill="none" stroke="#5fd9f8" stroke-width="2.5"/><polyline points="0,27 14,25 28,23 42,20 56,22 70,17 84,18 100,12" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.5" stroke-dasharray="3 3"/></svg></div></div></div><span class="tile-cap">LiveOps</span></div>
           </div>
           <div class="try-demo">試用示範 <span class="arr">↗</span></div>
@@ -317,17 +317,17 @@
     </div>
     <div class="case-row" id="caseRow">
       <div class="case">
-        <div class="ph ph1"><div class="cshop"><div class="cs-bar"><i></i><i></i><i></i><span>shop.zzzzz.com</span></div><div class="cs-grid"><div class="cs-card"><div class="ca a1"></div><span>$19.99</span></div><div class="cs-card"><div class="ca a2"></div><span>$9.99</span></div><div class="cs-card"><div class="ca a3"></div><span>$14.99</span></div><div class="cs-card"><div class="ca a4"></div><span>$24.99</span></div></div></div></div>
+        <div class="ph ph1"><img class="ph-img" src="../img/games/sega.jpg" alt="Storefront art" loading="lazy">
         <span class="chip">SEGA</span>
         <p>SEGA 透過 ZZZZZ 支援的結帳流程，推動全球市場成長。</p>
       </div>
       <div class="case">
-        <div class="ph ph2"><div class="cmob"><div class="cm-phone"><div class="cm-head"></div><div class="cm-grid"><div class="ca a2"></div><div class="ca a3"></div><div class="ca a4"></div><div class="ca a1"></div></div><div class="cm-foot"></div></div></div></div>
+        <div class="ph ph2"><img class="ph-img" src="../img/games/mytona.jpg" alt="Mobile game art" loading="lazy">
         <span class="chip">MYTONA</span>
         <p>MYTONA 在 ZZZZZ 上營運其網頁商店，並持續擴張。</p>
       </div>
       <div class="case">
-        <div class="ph ph3"><div class="cpay"><div class="cp-form"><b></b><i></i><i></i><div class="cp-btn">Pay $59.99</div></div><div class="cp-meth"><span></span><span></span><span></span><span></span></div></div></div>
+        <div class="ph ph3"><img class="ph-img" src="../img/games/ubisoft.jpg" alt="AAA key art" loading="lazy">
         <span class="chip">Ubisoft</span>
         <p>Ubisoft 透過 ZZZZZ 建立直接面向玩家的據點。</p>
       </div>
@@ -582,26 +582,22 @@ document.querySelectorAll('#featDots button').forEach((d, k) => d.addEventListen
 
 // spotlight arrows (cycle a wider pool of cases through three cards)
 const CASES = [
-  { chip: 'SEGA', text: 'SEGA 透過 ZZZZZ 支援的結帳流程，推動全球市場成長。', ph: 'ph1' },
-  { chip: 'MYTONA', text: 'MYTONA 在 ZZZZZ 上營運其網頁商店，並持續擴張。', ph: 'ph2' },
-  { chip: 'Ubisoft', text: 'Ubisoft 透過 ZZZZZ 建立直接面向玩家的據點。', ph: 'ph3' },
-  { chip: 'KOMPETE', text: '與創作者的合作夥伴關係，推動 KOMPETE 在 ZZZZZ 上爆發式成長。', ph: 'ph2' },
-  { chip: 'Hoosegow: Prison Boss', text: 'Hoosegow: Prison Boss 透過 ZZZZZ 開啟與玩家互動的新方式。', ph: 'ph1' },
-  { chip: 'Kakele MMORPG', text: 'Kakele MMORPG 透過 ZZZZZ 優惠牆提升營收。', ph: 'ph3' },
-  { chip: 'UnionPay', text: '透過 ZZZZZ 付款服務，銀聯卡使用率持續攀升。', ph: 'ph2' }
+  { chip: 'SEGA', text: 'SEGA powers worldwide growth through a ZZZZZ-driven checkout.', ph: 'ph1', img: '../img/games/sega.jpg', alt: 'Storefront art' },
+  { chip: 'MYTONA', text: 'MYTONA runs its web shop on ZZZZZ and keeps scaling.', ph: 'ph2', img: '../img/games/mytona.jpg', alt: 'Mobile game art' },
+  { chip: 'Ubisoft', text: 'Ubisoft builds out its direct-to-player presence with ZZZZZ.', ph: 'ph3', img: '../img/games/ubisoft.jpg', alt: 'AAA key art' },
+  { chip: 'KOMPETE', text: 'Creator partnerships fueled KOMPETE’s viral growth on ZZZZZ.', ph: 'ph2', img: '../img/games/kompete.jpg', alt: 'Tarkov Arena art' },
+  { chip: 'Hoosegow: Prison Boss', text: 'Hoosegow: Prison Boss opens new ways to engage players with ZZZZZ.', ph: 'ph1', img: '../img/games/hoosegow.jpg', alt: 'Mobile screenshot' },
+  { chip: 'Kakele MMORPG', text: 'Kakele MMORPG lifts revenue through the ZZZZZ offerwall.', ph: 'ph3', img: '../img/games/kakele.jpg', alt: 'MMORPG art' },
+  { chip: 'UnionPay', text: 'UnionPay card usage climbs via ZZZZZ Payments.', ph: 'ph2', img: '../img/games/unionpay.jpg', alt: 'Fantasy art' }
 ];
 const row = document.getElementById('caseRow');
-let caseIdx = 0;
-const MOCKS = {
-  ph1: '<div class="cshop"><div class="cs-bar"><i></i><i></i><i></i><span>shop.zzzzz.com</span></div><div class="cs-grid"><div class="cs-card"><div class="ca a1"></div><span>$19.99</span></div><div class="cs-card"><div class="ca a2"></div><span>$9.99</span></div><div class="cs-card"><div class="ca a3"></div><span>$14.99</span></div><div class="cs-card"><div class="ca a4"></div><span>$24.99</span></div></div></div>',
-  ph2: '<div class="cmob"><div class="cm-phone"><div class="cm-head"></div><div class="cm-grid"><div class="ca a2"></div><div class="ca a3"></div><div class="ca a4"></div><div class="ca a1"></div></div><div class="cm-foot"></div></div></div>',
-  ph3: '<div class="cpay"><div class="cp-form"><b></b><i></i><i></i><div class="cp-btn">Pay $59.99</div></div><div class="cp-meth"><span></span><span></span><span></span><span></span></div></div>'
-};
+let caseIdx = Math.floor(Date.now() / 3600000) % CASES.length; // rotates every hour (UTC)
+setInterval(() => { caseIdx = (caseIdx + 1) % CASES.length; repaint(); }, 3600000);
 function repaint() {
   [...row.children].forEach((card, k) => {
     const c = CASES[(caseIdx + k) % CASES.length];
     card.querySelector('.ph').className = 'ph ' + c.ph;
-    card.querySelector('.ph').innerHTML = MOCKS[c.ph];
+    card.querySelector('.ph').innerHTML = '<img class="ph-img" src="' + c.img + '" alt="' + c.alt + '" loading="lazy">';
     card.querySelector('.chip').textContent = c.chip;
     card.querySelector('p').textContent = c.text;
   });
