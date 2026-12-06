@@ -417,3 +417,14 @@ a.acc-more .arr { margin-left: 4px; color: #0aa6c9; }
 @media (prefers-reduced-motion: reduce) {
   .reveal { transition: none; opacity: 1; transform: none; }
 }
+
+/* mobile: stat grid & NPS gauge stack */
+@media(max-width:680px){
+  .stat-grid{grid-template-columns:1fr}
+  .nps-inner{grid-template-columns:1fr;gap:18px;justify-items:center;text-align:center}
+}
+@media (max-width: 720px) {
+  .stat-grid { grid-template-columns: minmax(0, 1fr); }
+  .stat { min-width: 0; }
+  .stat .num { font-size: clamp(44px, 13vw, 64px); word-break: break-word; }
+}

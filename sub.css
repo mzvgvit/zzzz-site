@@ -213,3 +213,48 @@ h2.h-d2{font-size:clamp(30px,3.8vw,50px);color:#111}
   .g2,.g3,.g4,.steps{grid-template-columns:1fr}
   h1.h-d{font-size:38px}
 }
+
+/* mobile: stack calculator rows, prevent horizontal overflow */
+@media(max-width:680px){
+  .calc{padding:8px 12px}
+  .calc .crow{flex-direction:column;align-items:flex-start;gap:2px;padding:12px 2px}
+  .calc input,.calc select{width:100%;min-width:0}
+}
+
+/* mobile: prevent horizontal overflow in fixed grids & flex rows */
+@media(max-width:800px){
+  .sect div[style*="display:flex"]{flex-wrap:wrap}
+  .sect div[style*="460px"]{grid-template-columns:1fr !important}
+  .card[style*="flex-wrap"]{flex-wrap:wrap}
+  .card div[style*="border-right"]{border-right:none !important;padding-right:0 !important;padding-bottom:14px;flex:100% !important}
+}
+@media(max-width:680px){
+  .calc .crow{min-width:0}
+  .calc .crow > *{min-width:0;max-width:100%}
+}
+
+@media(max-width:680px){
+  .card-l{grid-template-columns:1fr}
+  .ph-row{flex-wrap:wrap;justify-content:center}
+  .card-l > *{min-width:0}
+}
+
+@media(max-width:680px){
+  .phone{width:min(320px, calc(100vw - 40px));}
+  .phone .ph-item, .ph-row{max-width:100%}
+}
+
+@media(max-width:680px){
+  .btn{white-space:normal;font-size:15px}
+  .cta-row{flex-wrap:wrap}
+}
+
+@media(max-width:800px){
+  .sect div[style*="grid-template-columns"]{grid-template-columns:1fr !important}
+  .globe{display:none}
+}
+
+@media(max-width:480px){
+  .top .sp .btn{display:none}
+  .top{gap:14px}
+}
