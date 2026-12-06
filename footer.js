@@ -129,3 +129,31 @@
     }
   });
 })();
+
+// live revenue calculator (.calc) — payments pages
+(function () {
+  var calc = document.querySelector('.calc');
+  if (!calc || calc.dataset.calcLive) return;
+  calc.dataset.calcLive = '1';
+  var sel = calc.querySelector('select');
+  var input = calc.querySelector('input');
+  var out = calc.parentElement.querySelector('.res .rv');
+  if (!sel || !input || !out) return;
+  // estimated annual revenue per active player (USD) by market
+  var ARPU = { 'united states': 22.3, 'hong kong': 14.6, 'japan': 18.9, 'korea': 15.8,
+               '美國': 22.3, '香港': 14.6, '日本': 18.9, '韓國': 15.8, '한국': 15.8, '韓國': 15.8 };
+  var NET = 0.90; // minus Miracle fee (5%) and typical payment channel cost (~5%)
+  function recalc() {
+    var key = (sel.value || '').trim().toLowerCase();
+    var arpu = ARPU[key];
+    if (arpu === undefined) { for (var k in ARPU) { if (key.indexOf(k) !== -1 || k.indexOf(key) !== -1) { arpu = ARPU[k]; break; } } }
+    if (arpu === undefined) arpu = 22.3; // fallback: US rate
+    var players = parseFloat(String(input.value).replace(/[\s,]/g, '').replace(/[^0-9.]/g, ''));
+    if (!isFinite(players) || players < 0) players = 0;
+    var total = Math.round(players * arpu * NET);
+    out.textContent = '$' + total.toLocaleString('en-US');
+  }
+  sel.addEventListener('change', recalc);
+  input.addEventListener('input', recalc);
+  recalc();
+})();
