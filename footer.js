@@ -13,35 +13,35 @@
       <li><a href="sdk.html">In-Game Services</a></li><li><a href="payments.html">Login</a></li></ul></div>
     <div><h4>Resources</h4><ul>
       <li><a href="blog.html">Blog</a></li><li><a href="newsroom.html">Newsroom</a></li><li><a href="events.html">Events</a></li>
-      <li><a href="partner-spotlight.html">Partner Spotlight</a></li><li><a href="the-zz-report.html">The ZZZZZ Report</a></li>
-      <li><a href="world-map.html">ZZZZZ World Map</a></li><li><a href="podcast.html">Podcast</a></li><li><a href="tax-management.html">Tax management</a></li>
+      <li><a href="partner-spotlight.html">Partner Spotlight</a></li><li><a href="the-zz-report.html">The Miracle Inc. limited Report</a></li>
+      <li><a href="world-map.html">Miracle Inc. limited World Map</a></li><li><a href="podcast.html">Podcast</a></li><li><a href="tax-management.html">Tax management</a></li>
       <li><a href="ai-toolkit.html">Documentation</a></li><li><a href="sitemap.html">Site map</a></li></ul></div>
-    <div><h4>About ZZZZZ</h4><ul>
+    <div><h4>About Miracle Inc. limited</h4><ul>
       <li><a href="about-us.html">About us</a></li><li><a href="our-culture-and-values.html">Our culture</a></li><li><a href="security.html">Our security</a></li>
       <li><a href="sponsorships.html">Sponsorships</a></li><li><a href="ecosystem-marketplace.html">Ecosystem marketplace</a></li>
-      <li><a href="careers.html">Careers</a></li><li><a href="contact-us.html">Contact us</a></li><li><a href="numbers.html">ZZZZZ in numbers</a></li></ul></div>
+      <li><a href="careers.html">Careers</a></li><li><a href="contact-us.html">Contact us</a></li><li><a href="numbers.html">Miracle Inc. limited in numbers</a></li></ul></div>
     <div><h4>Solutions</h4><ul>
       <li><a href="web-shop.html">Web Shop</a></li><li><a href="mobile-buy-button.html">Mobile Buy Button</a></li>
       <li><a href="publishing-suite.html">Publishing Suite</a></li><li><a href="payments.html">Payments</a></li>
-      <li><a href="zz-pay.html">ZZZZZ Pay</a></li><li><a href="for-blockchain-layer.html">Blockchain</a></li><li><a href="gold-gift-card.html">ZZZZZ Gold</a></li>
+      <li><a href="zz-pay.html">Miracle Inc. limited Pay</a></li><li><a href="for-blockchain-layer.html">Blockchain</a></li><li><a href="gold-gift-card.html">Miracle Inc. limited Gold</a></li>
       <li><a href="funding.html">Funding</a></li>
       <li><a href="partner-network.html">Partner Network</a></li>
-      <li><a href="discord-bot.html">Bot in Discord</a></li><li><a href="mall.html">ZZZZZ Mall</a></li><li><a href="sitemap.html">All solutions</a></li></ul></div>
+      <li><a href="discord-bot.html">Bot in Discord</a></li><li><a href="mall.html">Miracle Inc. limited Mall</a></li><li><a href="sitemap.html">All solutions</a></li></ul></div>
     <div class="comm"><h4>Quick Links</h4><ul>
       <li><a href="index.html#bottom">Schedule a meeting</a></li>
       <li><a href="careers.html">Careers</a></li>
       <li><a href="events.html">Events</a></li>
       <li><a href="sitemap.html">FAQ</a></li><li><a href="contact-us.html">Support</a></li></ul>
-      <h4 style="margin-top:34px">Join the ZZZZZ community</h4>
+      <h4 style="margin-top:34px">Join the Miracle Inc. limited community</h4>
       <p style="font-size:13px;line-height:1.5">Don't miss a beat! Be the first to learn about our new developer tools and latest solution releases, and stay informed about industry news and events.</p>
       <form onsubmit="return false" style="display:flex;gap:10px;margin-top:14px">
         <input class="f-in" style="margin:0" placeholder="Email address" aria-label="Email address">
         <button class="btn btn-cy btn-sm">Sign up</button>
       </form>
-      <p class="consent">By submitting this form, you agree to receive updates and offers from ZZZZZ. You may unsubscribe at any time. For more information, please read our <a href="eula.html#section6" style="color:inherit">Privacy Notice</a>.</p>
+      <p class="consent">By submitting this form, you agree to receive updates and offers from Miracle Inc. limited. You may unsubscribe at any time. For more information, please read our <a href="eula.html#section6" style="color:inherit">Privacy Notice</a>.</p>
     </div>
   </div>
-  <div class="base"><span>Privacy Settings</span><a href="eula.html#section6" style="color:inherit">Privacy Notice</a><a href="eula.html" style="color:inherit">End User License Agreement</a><a href="eula.html#section17" style="color:inherit">EU consumers: Withdraw from Contract Here</a><span style="margin-left:auto">© 2006 — 2026 ZZZZZ (USA), Inc.</span><span>All services operational</span></div>
+  <div class="base"><span>Privacy Settings</span><a href="eula.html#section6" style="color:inherit">Privacy Notice</a><a href="eula.html" style="color:inherit">End User License Agreement</a><a href="eula.html#section17" style="color:inherit">EU consumers: Withdraw from Contract Here</a><span style="margin-left:auto">© 2006 — 2026 Miracle Inc. limited</span><span>All services operational</span></div>
 </footer>`);
     return;
   }
@@ -55,34 +55,34 @@
       <li><a href="` + p + `sdk.html">遊戲內服務</a></li><li><a href="` + p + `payments.html">登入</a></li></ul></div>
     <div><h4>資源</h4><ul>
       <li><a href="` + p + `blog.html">部落格</a></li><li><a href="` + p + `newsroom.html">新聞中心</a></li><li><a href="` + p + `events.html">活動</a></li>
-      <li><a href="` + p + `partner-spotlight.html">合作夥伴專題</a></li><li><a href="` + p + `the-zz-report.html">The ZZZZZ Report</a></li>
-      <li><a href="` + p + `world-map.html">ZZZZZ 全球分佈圖</a></li><li><a href="` + p + `podcast.html">Podcast</a></li><li><a href="` + p + `tax-management.html">稅務管理</a></li>
+      <li><a href="` + p + `partner-spotlight.html">合作夥伴專題</a></li><li><a href="` + p + `the-zz-report.html">The Miracle Inc. limited Report</a></li>
+      <li><a href="` + p + `world-map.html">Miracle Inc. limited 全球分佈圖</a></li><li><a href="` + p + `podcast.html">Podcast</a></li><li><a href="` + p + `tax-management.html">稅務管理</a></li>
       <li><a href="` + p + `ai-toolkit.html">技術文件</a></li><li><a href="` + p + `sitemap.html">網站地圖</a></li></ul></div>
-    <div><h4>關於 ZZZZZ</h4><ul>
+    <div><h4>關於 Miracle Inc. limited</h4><ul>
       <li><a href="` + p + `about-us.html">關於我們</a></li><li><a href="` + p + `our-culture-and-values.html">企業文化</a></li><li><a href="` + p + `security.html">安全防護</a></li>
       <li><a href="` + p + `sponsorships.html">贊助</a></li><li><a href="` + p + `ecosystem-marketplace.html">生態系市集</a></li>
-      <li><a href="` + p + `careers.html">工作機會</a></li><li><a href="` + p + `contact-us.html">聯絡我們</a></li><li><a href="` + p + `numbers.html">ZZZZZ 數據一覽</a></li></ul></div>
+      <li><a href="` + p + `careers.html">工作機會</a></li><li><a href="` + p + `contact-us.html">聯絡我們</a></li><li><a href="` + p + `numbers.html">Miracle Inc. limited 數據一覽</a></li></ul></div>
     <div><h4>解決方案</h4><ul>
       <li><a href="` + p + `web-shop.html">Web Shop</a></li><li><a href="` + p + `mobile-buy-button.html">Mobile Buy Button</a></li>
       <li><a href="` + p + `publishing-suite.html">Publishing Suite</a></li><li><a href="` + p + `payments.html">付款</a></li>
-      <li><a href="` + p + `zz-pay.html">ZZZZZ Pay</a></li><li><a href="` + p + `for-blockchain-layer.html">區塊鏈</a></li><li><a href="` + p + `gold-gift-card.html">ZZZZZ Gold</a></li>
+      <li><a href="` + p + `zz-pay.html">Miracle Inc. limited Pay</a></li><li><a href="` + p + `for-blockchain-layer.html">區塊鏈</a></li><li><a href="` + p + `gold-gift-card.html">Miracle Inc. limited Gold</a></li>
       <li><a href="` + p + `funding.html">融資</a></li>
       <li><a href="` + p + `partner-network.html">合作夥伴網路</a></li>
-      <li><a href="` + p + `discord-bot.html">Discord 機器人</a></li><li><a href="` + p + `mall.html">ZZZZZ Mall</a></li><li><a href="` + p + `sitemap.html">所有解決方案</a></li></ul></div>
+      <li><a href="` + p + `discord-bot.html">Discord 機器人</a></li><li><a href="` + p + `mall.html">Miracle Inc. limited Mall</a></li><li><a href="` + p + `sitemap.html">所有解決方案</a></li></ul></div>
     <div class="comm"><h4>快速連結</h4><ul>
       <li><a href="` + p + `index.html#bottom">預約會議</a></li>
       <li><a href="` + p + `careers.html">工作機會</a></li>
       <li><a href="` + p + `events.html">活動</a></li>
       <li><a href="` + p + `sitemap.html">常見問題</a></li><li><a href="` + p + `contact-us.html">支援服務</a></li></ul>
-      <h4 style="margin-top:34px">加入 ZZZZZ 社群</h4>
+      <h4 style="margin-top:34px">加入 Miracle Inc. limited 社群</h4>
       <p style="font-size:13px;line-height:1.5">別錯過任何消息!第一時間掌握我們最新的開發者工具與產品發佈動態,隨時了解產業新聞與活動。</p>
       <form onsubmit="return false" style="display:flex;gap:10px;margin-top:14px">
         <input class="f-in" style="margin:0" placeholder="電子郵件地址" aria-label="電子郵件地址">
         <button class="btn btn-cy btn-sm">訂閱</button>
       </form>
-      <p class="consent">提交此表單即表示您同意接收 ZZZZZ 的最新消息與優惠資訊,您可隨時取消訂閱。詳情請閱讀我們的<a href="` + p + `eula.html#section6" style="color:inherit">《隱私權聲明》</a>。</p>
+      <p class="consent">提交此表單即表示您同意接收 Miracle Inc. limited 的最新消息與優惠資訊,您可隨時取消訂閱。詳情請閱讀我們的<a href="` + p + `eula.html#section6" style="color:inherit">《隱私權聲明》</a>。</p>
     </div>
   </div>
-  <div class="base"><span>隱私權設定</span><a href="` + p + `eula.html#section6" style="color:inherit">隱私權聲明</a><a href="` + p + `eula.html" style="color:inherit">最終使用者授權協議</a><a href="` + p + `eula.html#section17" style="color:inherit">歐盟消費者：於此申請解除合約</a><span style="margin-left:auto">© 2006 — 2026 ZZZZZ (USA), Inc.</span><span>所有服務正常運作</span></div>
+  <div class="base"><span>隱私權設定</span><a href="` + p + `eula.html#section6" style="color:inherit">隱私權聲明</a><a href="` + p + `eula.html" style="color:inherit">最終使用者授權協議</a><a href="` + p + `eula.html#section17" style="color:inherit">歐盟消費者：於此申請解除合約</a><span style="margin-left:auto">© 2006 — 2026 Miracle Inc. limited</span><span>所有服務正常運作</span></div>
 </footer>`);
 })();

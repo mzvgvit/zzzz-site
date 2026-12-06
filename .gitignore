@@ -14,3 +14,7 @@ spotlight*.png
 zh-spotlight*.png
 en-header.png
 img-game/*/
+rebrand-*.png
+zh-*report*.png
+js-sweep-result*.json
+qa-*
