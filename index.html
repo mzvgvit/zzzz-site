@@ -693,5 +693,94 @@ try { if (!readConsent()) cbar.classList.add('show'); } catch (e) { cbar.classLi
 })();
 </script>
 
+<script>
+// wire remaining interactive stubs site-wide
+(function () {
+  function isZh() { return location.pathname.indexOf('/zh/') !== -1; }
+  // 1. newsletter forms (form with onsubmit return false) → mailto to business inbox
+  document.querySelectorAll('form[onsubmit]').forEach(function (f) {
+    if (f.dataset.wired) return;
+    var inp = f.querySelector('input'); var btn = f.querySelector('button');
+    if (!inp || !btn || f.dataset.wired === '1') return;
+    f.dataset.wired = '1';
+    btn.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      var v = (inp.value || '').trim();
+      var zh = isZh();
+      if (v.indexOf('@') === -1) {
+        inp.style.borderColor = '#e05252'; inp.focus();
+        if (inp.placeholder) inp.placeholder = zh ? '輸入有效的電子郵件' : 'Enter a valid email';
+        return;
+      }
+      var subj = (zh ? '訂閱資訊' : 'Newsletter subscription') + ' — Miracle Inc. limited';
+      location.href = 'mailto:business@miracleltd.com?subject=' + encodeURIComponent(subj) +
+                      '&body=' + encodeURIComponent((zh ? '電子郵件: ' : 'Email: ') + v);
+      var old = btn.textContent;
+      btn.textContent = zh ? '✓ 已開啟郵件' : '✓ Email opened';
+      setTimeout(function () { btn.textContent = old; }, 2600);
+    });
+  });
+  // 2. contact/message buttons (Send / Contact us without own onclick) → compose email from fields
+  Array.prototype.slice.call(document.querySelectorAll('button')).forEach(function (b) {
+    if (b.dataset.wired || b.getAttribute('onclick')) return;
+    var t = (b.textContent || '').trim();
+    if (!/^(Send|Contact us|送出|聯絡我們)$/i.test(t)) return;
+    b.dataset.wired = '1';
+    b.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      var scope = b.closest('form') || b.closest('section') || document;
+      var fields = Array.prototype.slice.call(scope.querySelectorAll('input, textarea'))
+        .map(function (i) { return (i.placeholder || i.name || 'field') + ': ' + (i.value || '').trim(); })
+        .filter(function (s) { return !/: $/.test(s); });
+      var zh = isZh();
+      var subj = (zh ? '聯絡請求' : 'Contact request') + ' — Miracle Inc. limited';
+      location.href = 'mailto:business@miracleltd.com?subject=' + encodeURIComponent(subj) +
+                      '&body=' + encodeURIComponent(fields.join('\n'));
+    });
+  });
+  // 3. 'Copy & install' — copy the adjacent code block to clipboard
+  document.querySelectorAll('button').forEach(function (b) {
+    if (b.dataset.wired || b.getAttribute('onclick')) return;
+    if (!/copy/i.test(b.textContent || '')) return;
+    b.dataset.wired = '1';
+    b.addEventListener('click', function () {
+      var code = b.closest('div').parentElement.querySelector('div[style*="monospace"], div[style*="ui-monospace"]');
+      var txt = code ? code.textContent.trim() : (b.closest('section').querySelector('code') || {}).textContent || '';
+      var old = b.textContent;
+      var done = function () { b.textContent = 'Copied ✓'; setTimeout(function () { b.textContent = old; }, 2200); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, done);
+      else done();
+    });
+  });
+  // 4. payments 'Learn more →' tiles: Hosted/Headless/… checkout options
+  var order = ['zz-pay.html', 'sdk.html', 'contact-us.html'];
+  document.querySelectorAll('.card-l').forEach(function (card) {
+    var lm = [...card.querySelectorAll('span,[role=button],div')].pop();
+    if (!lm || lm.dataset.wired) return;
+    if (!/^Learn more/.test((lm.textContent || '').trim()) && !/^深入瞭解/.test((lm.textContent || '').trim())) return;
+    lm.dataset.wired = '1';
+    lm.style.cursor = 'pointer';
+    lm.onclick = function () {
+      var zh = isZh();
+      var t = new URL(location.href).origin + location.pathname.replace(/[^/]*$/, '');
+      var i = [...card.parentNode.children].indexOf(card) % 3;
+      location.href = (zh ? 'zh/' : '') + order[i];
+    };
+  });
+  // 5. 'Privacy Settings' in footer base — reopen cookie settings
+  document.querySelectorAll('.base span, .base button').forEach(function (s) {
+    if (s.dataset.wired) return;
+    if (!/privacy settings|隱私權設定/i.test(s.textContent || '')) return;
+    s.dataset.wired = '1';
+    s.style.cursor = 'pointer';
+    s.onclick = function () {
+      try { localStorage.removeItem('zz-consent'); } catch (e) {}
+      var bar = document.getElementById('cookieBar');
+      if (bar) bar.classList.add('show');
+      else location.href = (isZh() ? '../' : '') + 'index.html';
+    };
+  });
+})();
+</script>
 </body>
 </html>
