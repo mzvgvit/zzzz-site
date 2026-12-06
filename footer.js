@@ -86,3 +86,46 @@
   <div class="base"><span>隱私權設定</span><a href="` + p + `eula.html#section6" style="color:inherit">隱私權聲明</a><a href="` + p + `eula.html" style="color:inherit">最終使用者授權協議</a><a href="` + p + `eula.html#section17" style="color:inherit">歐盟消費者：於此申請解除合約</a><span style="margin-left:auto">© Miracle Inc. limited</span><span>所有服務正常運作</span></div>
 </footer>`);
 })();
+
+// reveal-on-scroll (light pop-up animation)
+(function () {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var SEL = [
+    '.section-title', '.section-sub', '.card', '.case', '.tile', '.quote', '.acc-item',
+    '.prod-panel', '.duo-card', '.nps-inner', '.spot-head', '.content', '.slide-cta',
+    '.hero-foot', '.sh h1', '.sh p', '.cta-row', '.sect', '.links-grid', '.acc-tail', 'img'
+  ].join(',');
+  var els = Array.prototype.filter.call(document.querySelectorAll(SEL), function (el) {
+    if (el.closest('.topbar, .top, .meganav, nav, header, .nps-gauge svg, form')) return false;
+    if (el.tagName === 'IMG' && el.closest('.mock')) return false;
+    return true;
+  });
+  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      var el = en.target;
+      // stagger for siblings inside the same parent
+      var sibs = Array.prototype.filter.call(el.parentNode.children, function (c) {
+        return c.classList && c.classList.contains('reveal');
+      });
+      var i = sibs.indexOf(el) % 4;
+      el.style.transitionDelay = (i % 3) * 90 + 'ms';
+      el.classList.add('in');
+      io.unobserve(el);
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  els.forEach(function (el) {
+    if (el.classList.contains('reveal')) return;
+    var r = el.getBoundingClientRect();
+    if (r.top < innerHeight * 0.9) {
+      // already on first screen: reveal immediately without transform jump
+      el.classList.add('reveal');
+      void el.offsetWidth;
+      el.classList.add('in');
+    } else {
+      el.classList.add('reveal');
+      io.observe(el);
+    }
+  });
+})();
