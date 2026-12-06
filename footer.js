@@ -13,8 +13,8 @@
       <li><a href="sdk.html">In-Game Services</a></li><li><a href="payments.html">Login</a></li></ul></div>
     <div><h4>Resources</h4><ul>
       <li><a href="blog.html">Blog</a></li><li><a href="newsroom.html">Newsroom</a></li><li><a href="events.html">Events</a></li>
-      <li><a href="partner-spotlight.html">Partner Spotlight</a></li><li><a href="the-zz-report.html">The Miracle Inc. limited Report</a></li>
-      <li><a href="world-map.html">Miracle Inc. limited World Map</a></li><li><a href="podcast.html">Podcast</a></li><li><a href="tax-management.html">Tax management</a></li>
+      <li><a href="partner-spotlight.html">Partner Spotlight</a></li><li><a href="the-zz-report.html">The Miracle Report</a></li>
+      <li><a href="world-map.html">Miracle World Map</a></li><li><a href="podcast.html">Podcast</a></li><li><a href="tax-management.html">Tax management</a></li>
       <li><a href="ai-toolkit.html">Documentation</a></li><li><a href="sitemap.html">Site map</a></li></ul></div>
     <div><h4>About Miracle Inc. limited</h4><ul>
       <li><a href="about-us.html">About us</a></li><li><a href="our-culture-and-values.html">Our culture</a></li><li><a href="security.html">Our security</a></li>
@@ -23,10 +23,10 @@
     <div><h4>Solutions</h4><ul>
       <li><a href="web-shop.html">Web Shop</a></li><li><a href="mobile-buy-button.html">Mobile Buy Button</a></li>
       <li><a href="publishing-suite.html">Publishing Suite</a></li><li><a href="payments.html">Payments</a></li>
-      <li><a href="zz-pay.html">Miracle Inc. limited Pay</a></li><li><a href="for-blockchain-layer.html">Blockchain</a></li><li><a href="gold-gift-card.html">Miracle Inc. limited Gold</a></li>
+      <li><a href="zz-pay.html">Miracle Pay</a></li><li><a href="for-blockchain-layer.html">Blockchain</a></li><li><a href="gold-gift-card.html">Miracle Gold</a></li>
       <li><a href="funding.html">Funding</a></li>
       <li><a href="partner-network.html">Partner Network</a></li>
-      <li><a href="discord-bot.html">Bot in Discord</a></li><li><a href="mall.html">Miracle Inc. limited Mall</a></li><li><a href="sitemap.html">All solutions</a></li></ul></div>
+      <li><a href="discord-bot.html">Bot in Discord</a></li><li><a href="mall.html">Miracle Mall</a></li><li><a href="sitemap.html">All solutions</a></li></ul></div>
     <div class="comm"><h4>Quick Links</h4><ul>
       <li><a href="index.html#bottom">Schedule a meeting</a></li>
       <li><a href="careers.html">Careers</a></li>
@@ -55,7 +55,7 @@
       <li><a href="` + p + `sdk.html">遊戲內服務</a></li><li><a href="` + p + `payments.html">登入</a></li></ul></div>
     <div><h4>資源</h4><ul>
       <li><a href="` + p + `blog.html">部落格</a></li><li><a href="` + p + `newsroom.html">新聞中心</a></li><li><a href="` + p + `events.html">活動</a></li>
-      <li><a href="` + p + `partner-spotlight.html">合作夥伴專題</a></li><li><a href="` + p + `the-zz-report.html">The Miracle Inc. limited Report</a></li>
+      <li><a href="` + p + `partner-spotlight.html">合作夥伴專題</a></li><li><a href="` + p + `the-zz-report.html">The Miracle Report</a></li>
       <li><a href="` + p + `world-map.html">Miracle Inc. limited 全球分佈圖</a></li><li><a href="` + p + `podcast.html">Podcast</a></li><li><a href="` + p + `tax-management.html">稅務管理</a></li>
       <li><a href="` + p + `ai-toolkit.html">技術文件</a></li><li><a href="` + p + `sitemap.html">網站地圖</a></li></ul></div>
     <div><h4>關於 Miracle Inc. limited</h4><ul>
@@ -65,10 +65,10 @@
     <div><h4>解決方案</h4><ul>
       <li><a href="` + p + `web-shop.html">Web Shop</a></li><li><a href="` + p + `mobile-buy-button.html">Mobile Buy Button</a></li>
       <li><a href="` + p + `publishing-suite.html">Publishing Suite</a></li><li><a href="` + p + `payments.html">付款</a></li>
-      <li><a href="` + p + `zz-pay.html">Miracle Inc. limited Pay</a></li><li><a href="` + p + `for-blockchain-layer.html">區塊鏈</a></li><li><a href="` + p + `gold-gift-card.html">Miracle Inc. limited Gold</a></li>
+      <li><a href="` + p + `zz-pay.html">Miracle Pay</a></li><li><a href="` + p + `for-blockchain-layer.html">區塊鏈</a></li><li><a href="` + p + `gold-gift-card.html">Miracle Gold</a></li>
       <li><a href="` + p + `funding.html">融資</a></li>
       <li><a href="` + p + `partner-network.html">合作夥伴網路</a></li>
-      <li><a href="` + p + `discord-bot.html">Discord 機器人</a></li><li><a href="` + p + `mall.html">Miracle Inc. limited Mall</a></li><li><a href="` + p + `sitemap.html">所有解決方案</a></li></ul></div>
+      <li><a href="` + p + `discord-bot.html">Discord 機器人</a></li><li><a href="` + p + `mall.html">Miracle Mall</a></li><li><a href="` + p + `sitemap.html">所有解決方案</a></li></ul></div>
     <div class="comm"><h4>快速連結</h4><ul>
       <li><a href="` + p + `index.html#bottom">預約會議</a></li>
       <li><a href="` + p + `careers.html">工作機會</a></li>
