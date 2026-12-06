@@ -67,10 +67,14 @@
     if (!drop.contains(e.target)) menu.style.display = 'none';
   });
   search.addEventListener('input', apply);
-  // rows: open application contact page
-  var link = zh ? 'contact-us.html' : 'contact-us.html';
+  // rows: open a prefilled application email to the Miracle careers inbox
   rows.forEach(function (r) {
-    r.onclick = function () { location.href = link; };
+    var title = (r.querySelector('[style*="font-weight:600"]') || {}).textContent || '';
+    title = title.trim();
+    r.onclick = function () {
+      var subject = (zh ? '職位申請: ' : 'Application: ') + title;
+      location.href = 'mailto:careers@miracleltd.com?subject=' + encodeURIComponent(subject);
+    };
   });
 })();
 </script>
